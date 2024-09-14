@@ -1,0 +1,1 @@
+https://yandex.ru/images/search?pos=7&from=tabbar&img_url=https%3A%2F%2Fsun9-80.userapi.com%2Fsun9-33%2Fimpg%2F3fzBuRT43eTmsvzAY2D7YY4MDiHzQY7s_BYRqA%2FKTyc5sZibz4.jpg%3Fsize%3D98x130%26quality%3D96%26sign%3Dc13111436fb373b6bbe16dd75471dc66%26type%3Dalbum&text=собака&rpt=simage&lr=213
